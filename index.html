@@ -1,0 +1,356 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#c9c5f5">
+    <title>A Little World for Wadi ♡</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <audio id="backgroundMusic" loop>
+    <source src="assets/music.mp3" type="audio/mpeg">
+    </audio>
+
+    <button class="music-toggle" id="musicToggle" aria-label="Toggle music">
+        <span id="musicIcon">♫</span>
+        <span id="musicLabel">Music off</span>
+    </button>
+    <div class="language-switcher">
+        <button data-lang="en">EN</button>
+        <button data-lang="mm">မြန်မာ</button>
+        <button data-lang="th">ไทย</button>
+    </div>
+
+
+    <div class="progress-bar" id="progressBar"></div>
+
+    <main>
+
+        <!-- WELCOME -->
+
+        <section class="welcome-section" id="welcome">
+            <div class="sky sky-welcome"></div>
+
+            <div class="welcome-content">
+                <p class="eyebrow">A LITTLE WORLD MADE WITH LOVE</p>
+
+                <h1>Hi, Baby Wadi <span>♡</span></h1>
+
+                <p class="welcome-description">
+                    I made something special just for you.
+                    It's a little world where you can visit
+                    whenever you miss me.
+                </p>
+
+                <button class="primary-button" id="enterButton">
+                    Touch the clouds to enter ♡
+                </button>
+
+                <div class="scroll-hint">
+                    <span>Made with love by John John</span>
+                    <span class="down-arrow">↓</span>
+                </div>
+            </div>
+
+            <div class="cloud cloud-one"></div>
+            <div class="cloud cloud-two"></div>
+            <div class="cloud cloud-three"></div>
+            <div class="cloud cloud-four"></div>
+            <div class="cloud cloud-five"></div>
+        </section>
+
+        <!-- LOVE LETTER -->
+
+        <section class="letter-section section" id="letter">
+            <div class="section-heading">
+                <span class="section-label">A MESSAGE FROM MY HEART</span>
+                <h2>A letter for you 💌</h2>
+                <p>There are some things I want you to know.</p>
+            </div>
+
+            <div class="letter-envelope">
+                <div class="letter-icon">♡</div>
+
+                <div class="letter-paper">
+                    <h3>To my Baby Wadi,</h3>
+
+                    <div class="letter-text">
+                        <p>Hi, my Baby Wadi. ☁️❤️</p>
+
+                        <p>
+                            If you're reading this, I hope you're smiling a little right now.
+                            I made this little world just for you, because even though we're
+                            far away from each other, I still want to give you something
+                            that makes you feel close to me.
+                        </p>
+
+                        <p>
+                            When we don't get to talk for weeks, or even months, because
+                            your phone gets taken away, I can't message you, hear your
+                            voice, or know how your day is going. I miss you during those
+                            times, more than I can explain.
+                        </p>
+
+                        <p>
+                            But Wadi, please remember that my feelings for you are real,
+                            and they don't disappear just because we don't talk. They
+                            don't become smaller because of the distance, the silence,
+                            or the time we spend apart
+                        </p>
+
+                        <p>
+                            I can wait for you. Even when the days feel long, even when
+                            I miss you badly, and even when I have nothing but memories
+                            of our conversations to make me smile. I still want to be
+                            here when you come back.
+                        </p>
+
+                        <p>
+                            If I could teleport, I would come to Thailand just to hug you.
+                            I would hold you for a long time, tell you how much I missed
+                            you, and probably annoy you until you told me to stop. But I
+                            would still ask for one more hug.
+                        </p>
+
+                        <p>
+                            Sometimes I look at the sky and wonder if you're looking at
+                            the same clouds as me. Maybe we're under different skies,
+                            in different countries, but I like imagining that we're
+                            looking at the same moon.
+                        </p>
+
+                        <p>
+                            I wish I could send my hugs through those clouds, so whenever
+                            you feel lonely, one could find you and remind you that
+                            somewhere in Myanmar, there's someone who loves you and is
+                            thinking about you.
+                        </p>
+
+                        <p>
+                            You don't have to reply to this letter. You don't have to
+                            feel guilty about the times we can't talk. I just want you
+                            to know what is in my heart.
+                        </p>
+
+                        <p>
+                            I love you, Wadi. I miss you, I will wait for you, and my
+                            feelings are still here, no matter how much time passes.
+                        </p>
+
+                        <p>
+                            Whenever you come back, you will still find me here,
+                            loving you. ❤️
+                        </p>
+
+                        <p class="letter-signature">
+                            Forever your John John.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <button class="secondary-button" id="letterNext">
+                Continue our little journey →
+            </button>
+        </section>
+
+        <!-- VIRTUAL HUG -->
+        <section class="hug-section section" id="hug">
+            <div class="section-heading">
+                <span class="section-label">A HUG THROUGH THE SCREEN</span>
+                <h2>Come a little closer 🫂</h2>
+                <p>If I were there, this is what I would do.</p>
+            </div>
+
+            <div class="hug-scene">
+                <div class="moon"></div>
+                <div class="scene-stars"></div>
+
+                <div class="characters" id="characters">
+                    <img
+                        src="assets/couple-hug.png"
+                        alt="John John and Nan Shwe Wadi Nway hugging"
+                        class="couple-hug-image"
+                    >
+                </div>
+
+                <div class="hug-hearts" id="hugHearts"></div>
+            </div>
+
+            <div class="hug-message" id="hugMessage">
+                <h3>Sending you the biggest hug! ❤️</h3>
+                <p>Imagine I'm holding you right now.</p>
+            </div>
+
+            <button class="primary-button" id="hugButton">
+                Give me a hug 🫂
+            </button>
+        </section>
+
+        <!-- DISTANCE -->
+
+        <section class="distance-section section" id="distance">
+            <div class="section-heading">
+                <span class="section-label">TWO COUNTRIES, ONE HEART</span>
+                <h2>Under the same sky 🌏</h2>
+                <p>Different places, but you're always close to my heart.</p>
+            </div>
+
+            <div class="distance-card">
+                <div class="country">
+                    <div class="country-flag">🇲🇲</div>
+                    <h3>Yangon</h3>
+                    <p>Myanmar</p>
+                    <span>John John</span>
+                </div>
+
+                <div class="distance-middle">
+                    <div class="heart-line">
+                        <span>♡</span>
+                    </div>
+                    <h2>≈ 256 km</h2>
+                    <p>Approximate straight-line distance</p>
+                    <span class="distance-caption">One heart connecting two places</span>
+                </div>
+
+                <div class="country">
+                    <div class="country-flag">🇹🇭</div>
+                    <h3>Mae Sot</h3>
+                    <p>Thailand</p>
+                    <span>Nan Shwe Wadi Nway</span>
+                </div>
+            </div>
+
+            <p class="distance-quote">
+                "No matter how far apart we are, my heart will always find you." ❤️
+            </p>
+        </section>
+
+        <!-- HIDDEN MESSAGES -->
+
+        <section class="messages-section section" id="messages">
+            <div class="section-heading">
+                <span class="section-label">LITTLE NOTES FROM ME</span>
+                <h2>Find a message in the clouds ☁️</h2>
+                <p>Touch a cloud. Maybe there's a little message waiting for you.</p>
+            </div>
+
+            <div class="message-clouds">
+                <button class="message-cloud" data-message="I miss you, my Baby.">
+                    <span>☁</span>
+                    <small>Touch me</small>
+                </button>
+
+                <button class="message-cloud" data-message="You're my favourite person.">
+                    <span>☁</span>
+                    <small>Touch me</small>
+                </button>
+
+                <button class="message-cloud" data-message="Even when we're far apart, you're always in my heart.">
+                    <span>☁</span>
+                    <small>Touch me</small>
+                </button>
+
+                <button class="message-cloud" data-message="I wish I could steal one hug from you right now.">
+                    <span>☁</span>
+                    <small>Touch me</small>
+                </button>
+
+                <button class="message-cloud" data-message="Don't forget that someone is thinking about you. ❤️">
+                    <span>☁</span>
+                    <small>Touch me</small>
+                </button>
+
+                <button class="message-cloud" data-message="I wish I could meet you in real life. ❤️">
+                    <span>☁</span>
+                    <small>Touch me</small>
+                </button>
+            </div>
+
+            <div class="message-display" id="messageDisplay">
+                <span class="message-heart">♡</span>
+                <p id="messageText">Your little message will appear here.</p>
+            </div>
+        </section>
+
+        <!-- FINAL PROMISE -->
+
+        <section class="promise-section section" id="promise">
+            <div class="promise-sky"></div>
+
+            <div class="promise-content">
+                <span class="section-label">A PROMISE UNDER THE MOON</span>
+
+                <div class="final-moon">☾</div>
+
+                <h2>One day, we'll be under the same sky. ❤️</h2>
+
+                <p class="promise-intro">
+                    Before you leave this little world, there's one more thing
+                    I want you to remember.
+                </p>
+
+                <div class="promise-reveal" id="promiseReveal">
+                    <p>
+                        Even when we can't talk, I promise to keep loving you.
+                        I promise to be patient and wait for the days when we can
+                        talk again. I hope that one day, I can finally hold you
+                        in my arms instead of sending hugs through a screen.
+                    </p>
+
+                    <p>
+                        I don't know exactly what the future will look like,
+                        but I know my feelings for you are real. I want to keep
+                        trying, keep loving you, and hopefully build a beautiful
+                        future together.
+                    </p>
+
+                    <p>
+                        No matter how many clouds are between us, I hope one day
+                        we won't have to look at the same moon from different
+                        countries anymore.
+                    </p>
+
+                    <p>
+                        Until that day comes, remember that you have someone in
+                        Myanmar who loves you, misses you, and is looking forward
+                        to the day he can finally hug you.
+                    </p>
+
+                    <p>
+                        <strong>
+                            My love for you is real, Wadi. And that's the promise
+                            I want you to remember. ❤️
+                        </strong>
+                    </p>
+                </div>
+
+                <button class="primary-button promise-button" id="promiseButton">
+                    My promise to you 🌙
+                </button>
+
+                <p class="final-love" id="finalLove">
+                    I love you, Baby Wadi. ♡
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Made with love, from John John to Nan Shwe Wadi Nway.</p>
+        <span>Across the distance, under one sky. ☁️</span>
+    </footer>
+
+    <div class="toast" id="toast" role="status"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
